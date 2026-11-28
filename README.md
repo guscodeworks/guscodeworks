@@ -8,7 +8,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Desenvolvedor+Back-End"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Desenvolvedor+Back-End+em+forma%C3%A7%C3%A3o;Java+%2B+Spring+Boot"
     alt="Typing SVG"
   />
 </p>
@@ -27,10 +27,6 @@
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 
-  <a href="https://github.com/guscodeworks">
-    <img src="https://img.shields.io/badge/GitHub-guscodeworks-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-
   <a href="mailto:gustavonascimentodasilva23@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contato-111827?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -38,10 +34,11 @@
 
 ---
 
-## 💻 Technical Skills:
+## 💻 Tecnologias
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white" alt="Spring Boot">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
@@ -61,10 +58,9 @@
 <table>
   <tr>
     <td width="100%">
-      <h3>📍 <a href="https://github.com/guscodeworks/Ponto-Escolar">ATestaPonto (ATP)</a></h3>
+      <h3>📍 <a href="https://github.com/guscodeworks/ATestaPonto">ATestaPonto (ATP)</a></h3>
       <p>
-        Atualmente desenvolvendo:
-        <a href="https://github.com/guscodeworks/Ponto-Escolar"><strong>ATestaPonto</strong></a>
+        Sistema de registro de ponto para funcionários de escolas. Back-end em migração de Node.js/Express para <strong>Java 21 + Spring Boot</strong>, com MySQL.
       </p>
       <p>
         <a href="https://github.com/guscodeworks/ATestaPonto">
