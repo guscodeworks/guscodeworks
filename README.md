@@ -8,7 +8,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Desenvolvedor+Back-End+em+forma%C3%A7%C3%A3o;Java+%2B+Spring+Boot"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Desenvolvedor+Back-End;Java+%2B+Spring+Boot"
     alt="Typing SVG"
   />
 </p>
